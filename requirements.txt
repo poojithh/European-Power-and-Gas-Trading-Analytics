@@ -1,0 +1,19 @@
+streamlit>=1.56.0
+plotly>=6.0.0
+pandas>=2.2.0
+numpy>=1.26.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+yfinance>=0.2.37
+entsoe-py>=0.6.0
+scikit-learn>=1.4.0
+statsmodels>=0.14.0
+feedparser>=6.0.0
+hmmlearn>=0.3.0
+
+# Layer 4 (LSTM forecaster, FinBERT sentiment). Kept to plain requirement lines: the
+# Hugging Face Space builder skips a requirements file that carries pip options such as
+# --extra-index-url. For a CPU-only install elsewhere, install torch first with
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2.0
+transformers>=4.38.0

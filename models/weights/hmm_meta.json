@@ -1,0 +1,36 @@
+{
+  "feature_cols": [
+    "no2_z",
+    "nl_z",
+    "spread_z",
+    "ttf_z",
+    "storage_dev",
+    "no2_vol5_z",
+    "hydro_pct",
+    "wind_de_z"
+  ],
+  "n_states": 4,
+  "n_obs": 499,
+  "date_min": "2024-10-14",
+  "date_max": "2026-10-08",
+  "regime_labels": {
+    "0": "Geopolitical stress",
+    "1": "Hydro-driven",
+    "3": "Renewables-driven",
+    "2": "Gas-driven"
+  },
+  "state_pcts": {
+    "Geopolitical stress": 21.6,
+    "Hydro-driven": 11.8,
+    "Gas-driven": 45.3,
+    "Renewables-driven": 21.2
+  },
+  "state_durations": {
+    "Geopolitical stress": 103.9,
+    "Hydro-driven": 59.0,
+    "Gas-driven": 113.0,
+    "Renewables-driven": 35.4
+  },
+  "log_prob": -5342.82,
+  "trained_at": "2026-10-13T14:29:26.527707"
+}
